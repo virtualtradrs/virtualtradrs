@@ -59,10 +59,6 @@ Curated, link-checked paths — what to learn, in what order, from primary sourc
 - [ethical-hacking-roadmap](https://github.com/virtualtradrs/ethical-hacking-roadmap) — learning ethical
   hacking the legal way, through to responsible disclosure.
 
-Repositories still being written out: `red-team-tools`, `bug-bounty-university`, `cyber-payloads`,
-`ai-penetration-testing`. They hold a placeholder README today; we would rather label them that way than
-describe work that does not exist yet.
-
 ---
 
 ## Get in touch
